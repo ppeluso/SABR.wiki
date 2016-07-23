@@ -10,7 +10,7 @@ Below is a plot of the volatility smile on /KC AUG 12 16 puts when the price of 
 
 I was then able to also calculate the greeks of a given option by using the Black-Scholes equation. 
 ![](https://github.com/ppeluso/SABR/blob/master/KC_delta_Put.png)
-Below is a graph of how the delta of an ATM /KC put option changes as the underlying price changes. 
+This is a graph of how the delta of an ATM /KC put option changes as the underlying price changes. 
 
 
 
