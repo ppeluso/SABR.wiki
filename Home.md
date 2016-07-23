@@ -12,5 +12,6 @@ I was then able to also calculate the greeks of a given option by using the Blac
 ![](https://github.com/ppeluso/SABR/blob/master/KC_delta_Put.png)
 This is a graph of how the delta of an ATM /KC put option changes as the underlying price changes. 
 
-
+I was also able to use these functions to create a Volatility surface. 
+![](https://github.com/ppeluso/SABR/blob/master/SPYsurface.png)
 
